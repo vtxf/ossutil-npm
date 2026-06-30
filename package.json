@@ -1,0 +1,24 @@
+{
+  "name": "ossutil",
+  "version": "2.3.0",
+  "description": "阿里云ossutil 2.0统一入口 - 包含所有平台的二进制文件，开箱即用",
+  "main": "lib/main.js",
+  "bin": {
+    "ossutil": "./lib/main.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["ossutil", "aliyun", "oss", "cli"],
+  "author": "vtxf",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": ["win32", "darwin", "linux"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vtxf/ossutil-npm.git"
+  },
+  "homepage": "https://github.com/vtxf/ossutil-npm#readme"
+}
