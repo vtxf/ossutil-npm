@@ -9,7 +9,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["ossutil", "aliyun", "oss", "cli"],
+  "keywords": ["ossutil", "aliyun", "oss", "cli", "alibabacloud", "storage"],
   "author": "vtxf",
   "license": "MIT",
   "engines": {
@@ -20,5 +20,13 @@
     "type": "git",
     "url": "https://github.com/vtxf/ossutil-npm.git"
   },
-  "homepage": "https://github.com/vtxf/ossutil-npm#readme"
+  "homepage": "https://github.com/vtxf/ossutil-npm#readme",
+  "bugs": {
+    "url": "https://github.com/vtxf/ossutil-npm/issues"
+  },
+  "originalRepository": {
+    "type": "git",
+    "url": "https://github.com/aliyun/ossutil"
+  },
+  "officialDocs": "https://help.aliyun.com/zh/oss/developer-reference/ossutil-overview/"
 }
